@@ -1,0 +1,14 @@
+# Core Telegram Bot
+pyTelegramBotAPI>=4.14.0
+
+# System & Process Management
+psutil>=5.9.0
+
+# Web Server (Keep Alive)
+Flask>=3.0.0
+
+# Optional but recommended
+requests>=2.31.0
+
+# For Windows (if running on Windows, needed for CREATE_NO_WINDOW)
+# colorama>=0.4.6
